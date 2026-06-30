@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Section 03: Beyond the Campus - Gosrani BCA College</title>
+    
+    <!-- Editorial Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --navy-command: #0a2540;
+            --amethyst-purple: #7e22ce;
+            --purple-light: #f3e8ff;
+            --purple-glow: rgba(126, 34, 206, 0.15);
+            
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --bg-base: #ffffff;
+            --border-color: #e2e8f0;
+            
+            --shadow-sm: 0 4px 6px -1px rgba(0,0,0,0.05);
+            --shadow-md: 0 12px 25px -4px rgba(10, 37, 64, 0.08);
+            --shadow-hover: 0 25px 35px -5px rgba(126, 34, 206, 0.22);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-base);
+            color: var(--text-main);
+            line-height: 1.7;
+            overflow-x: hidden;
+            /* PROJECTOR-SAFE AMETHYST DOT MATRIX */
+            background-image: radial-gradient(rgba(126, 34, 206, 0.3) 1.5px, transparent 1.5px);
+            background-size: 28px 28px;
+        }
+
+        h1, h2, h3, h4, h5 { font-family: 'Lexend', sans-serif; color: var(--navy-command); }
+
+        /* --- NON-STICKY GRAND SPLIT-HEADER --- */
+        .grand-header {
+            background: #ffffff;
+            border-bottom: 4px solid var(--navy-command);
+            padding: 1.8rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: var(--shadow-sm);
+            position: relative; /* Scrolls naturally per your snippet instruction */
+            z-index: 10;
+        }
+
+        .header-logo-slot {
+            width: 130px; height: 130px; border-radius: 50%;
+            border: 2px dashed #94a3b8; background: #f8fafc;
+            display: flex; align-items: center; justify-content: center;
+            text-align: center; font-size: 0.68rem; font-weight: 700; color: #64748b;
+            padding: 6px; flex-shrink: 0; transition: all 0.3s ease;
+        }
+
+        .header-logo-slot:hover { border-color: var(--amethyst-purple); background: var(--purple-light); color: var(--amethyst-purple); }
+
+        .header-center { text-align: center; flex: 1; padding: 0 2rem; }
+        .header-center .trust-eyebrow { font-size: 1.3rem; font-weight: 700; color: var(--amethyst-purple); letter-spacing: 3px; text-transform: uppercase; display: block; margin-bottom: 0.4rem; }
+        .header-center h1 { font-size: 2.2rem; font-weight: 900; letter-spacing: -0.5px; line-height: 1.1; }
+        .header-center .accreditation-sub { font-size: 1rem; color: var(--text-muted); font-weight: 600; margin-top: 0.4rem; display: inline-block; background: #f1f5f9; padding: 0.2rem 1rem; border-radius: 50px; }
+
+        /* Navigation Bar */
+        .sub-nav {
+            background: #0f172a; color: white; padding: 0.8rem 5%;
+            display: flex; justify-content: space-between; align-items: center;
+            font-size: 0.9rem; font-weight: 500;
+        }
+
+        .back-btn {
+            color: #c084fc; text-decoration: none; font-weight: 700;
+            display: flex; align-items: center; gap: 0.5rem; transition: transform 0.2s ease;
+        }
+        .back-btn:hover { transform: translateX(-5px); }
+
+        /* --- HERO --- */
+        .hero { text-align: center; max-width: 950px; margin: 4.5rem auto 3.5rem auto; padding: 0 5%; }
+        .hero .section-pill { background: var(--purple-light); color: var(--amethyst-purple); font-weight: 800; font-size: 0.85rem; padding: 0.4rem 1.4rem; border-radius: 50px; text-transform: uppercase; letter-spacing: 2px; display: inline-block; margin-bottom: 1rem; }
+        .hero h2 { font-size: 3.8rem; font-weight: 900; letter-spacing: -1.5px; line-height: 1.1; margin-bottom: 0.8rem; }
+        .hero p { font-size: 1.25rem; color: var(--text-muted); font-weight: 300; }
+
+        /* --- MAIN LAYOUT & EXPERIENTIAL CARDS --- */
+        .container { max-width: 1320px; margin: 0 auto 6rem auto; padding: 0 4%; }
+
+        .experience-card {
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-radius: 32px;
+            padding: 3.5rem;
+            margin-bottom: 4.5rem;
+            box-shadow: var(--shadow-md);
+            transition: all 0.45s cubic-bezier(0.165, 0.84, 0.44, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .experience-card::top { border-top: 8px solid var(--amethyst-purple); }
+        .experience-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-hover); border-color: #d8b4fe; }
+
+        .card-header { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 2.5rem; }
+        .card-header h3 { font-size: 2.4rem; font-weight: 800; letter-spacing: -0.5px; display: flex; align-items: center; gap: 1rem; }
+        .card-header h3 i { color: var(--amethyst-purple); }
+        .card-header p { color: var(--text-muted); font-size: 1.05rem; max-width: 700px; margin-top: 0.5rem; }
+
+        .img-tag { background: #f8fafc; border: 1px solid var(--border-color); color: var(--amethyst-purple); font-weight: 700; font-size: 0.8rem; padding: 0.4rem 1rem; border-radius: 50px; height: fit-content; }
+
+        /* --- PHOTO GRID VARIATIONS (EXACT SPEC COUNTS) --- */
+        .img-placeholder {
+            width: 100%; background-color: #f1f5f9; background-size: cover; background-position: center;
+            border-radius: 20px; position: relative; overflow: hidden;
+            border: 1px solid rgba(0,0,0,0.08); min-height: 260px;
+        }
+
+        .img-label {
+            position: absolute; bottom: 0; left: 0; right: 0;
+            background: linear-gradient(to top, rgba(15,23,42,0.85), transparent);
+            color: white; padding: 1.5rem 1.2rem 0.8rem 1.2rem;
+            font-size: 0.85rem; font-weight: 600; letter-spacing: 0.5px;
+        }
+
+        /* Grid 2 Imgs */
+        .grid-split-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+
+        /* Grid 1 Large Img */
+        .grid-single { width: 100%; height: 400px; }
+
+        /* Grid 4 Imgs Mosaic */
+        .grid-mosaic-4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+
+        /* Grid Flagship 3 Imgs (1 Left Large, 2 Right Stacked) */
+        .grid-flagship-3 { display: grid; grid-template-columns: 1.4fr 1fr; gap: 1.8rem; }
+        .flagship-stacked { display: grid; grid-template-rows: 1fr 1fr; gap: 1.8rem; }
+
+        /* --- GRAND FOOTER CTA --- */
+        .beyond-closing {
+            background: linear-gradient(135deg, #4c1d95 0%, #2e1065 100%);
+            color: white; text-align: center; padding: 5rem 3rem;
+            border-radius: 32px; margin: 6rem 0 4rem 0;
+            box-shadow: 0 25px 35px -10px rgba(126, 34, 206, 0.35);
+            border: 2px solid #a855f7;
+        }
+
+        .beyond-closing h2 { color: white; font-size: 3.2rem; font-weight: 900; letter-spacing: 2px; margin-bottom: 1rem; }
+        .beyond-closing p { font-size: 1.3rem; color: #e9d5ff; max-width: 750px; margin: 0 auto; }
+
+        footer { background: white; border-top: 1px solid var(--border-color); padding: 2.5rem 5%; text-align: center; color: var(--text-muted); font-size: 0.9rem; }
+
+        @media screen and (max-width: 960px) {
+            .grid-split-2, .grid-mosaic-4, .grid-flagship-3 { grid-template-columns: 1fr; }
+            .grid-single { height: 280px; }
+            .hero h2 { font-size: 2.8rem; }
+            .card-header h3 { font-size: 1.8rem; }
+            .experience-card { padding: 2rem; }
+            .grand-header { flex-direction: column; gap: 1rem; }
+            .header-center h1 { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NON-STICKY GRAND SPLIT-HEADER -->
+    <header class="grand-header">
+        <img class="header-logo-slot" src="./oet logo.png" alt="logo-1"></img>
+        <div class="header-center">
+            <span class="trust-eyebrow">Oshwal Education Trust Managed</span>
+            <h1>SMT. C.Z.M. GOSRANI B.C.A. COLLEGE</h1>
+            <div class="accreditation-sub"><i class="fa-solid fa-award"></i> BCA & M.Sc. (IT & CA) • UGC Validated Hub</div>
+        </div>
+        <img class="header-logo-slot" src="./czmg-logo.png" alt="logo-2" ></img>
+    </header>
+
+    <!-- SUB NAVIGATION -->
+    <div class="sub-nav">
+        <a href="./index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Return to Main Exhibition</a>
+        <span>Section 03 // Experiential Student Footprint</span>
+    </div>
+
+    <!-- HERO HOOK -->
+    <section class="hero">
+        <span class="section-pill">The Holistic Scholar</span>
+        <h2>Beyond the Campus</h2>
+        <p>True education is lived, not just lectured. Discover the leadership incubators, corporate footprints, cultural fests, and high-energy showdowns that shape Gosrani student life.</p>
+    </section>
+
+    <div class="container">
+
+        <!-- 1. CAMPUS LEADERSHIP & CLUBS (2 IMAGES REQUESTED) -->
+        <div class="experience-card" style="border-top: 8px solid var(--amethyst-purple);">
+            <div class="card-header">
+                <div>
+                    <h3><i class="fa-solid fa-users-viewfinder"></i> Campus Leadership & Clubs</h3>
+                    <p>Incubating tomorrow's tech leaders. From spearheading campus organizational committees to driving impactful community outreach via our active <strong>Social Service Club (SSC)</strong>, students take ownership of real-world event coordination and student mentorship.</p>
+                </div>
+                <span class="img-tag"><i class="fa-solid fa-camera"></i> 2 Image Bay</span>
+            </div>
+
+            <div class="grid-split-2">
+                <!-- Replace background-image URLs with your club photos -->
+                <div class="img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80');">
+                    <div class="img-label">Social Service Club & Student In Charge Committees</div>
+                </div>
+                <div class="img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=80');">
+                    <div class="img-label">Peer Mentorship & Organizational Planning Sessions</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. NCC (1 IMAGE REQUESTED) -->
+        <div class="experience-card" style="border-top: 8px solid #9333ea;">
+            <div class="card-header">
+                <div>
+                    <h3><i class="fa-solid fa-shield-halved"></i> National Cadet Corps (NCC)</h3>
+                    <p>Instilling unwavering discipline, character, and nation-building ethics. Our NCC wing trains BCA cadets in rigorous leadership drills, national camps, and civic duty—creating resilient professionals forged under pressure.</p>
+                </div>
+                <span class="img-tag"><i class="fa-solid fa-camera"></i> 1 Image Bay</span>
+            </div>
+
+            <div class="img-placeholder grid-single" style="background-image: url('https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=1200&q=80');">
+                <div class="img-label">Gosrani College NCC Cadets in Ceremonial Formation</div>
+            </div>
+        </div>
+
+        <!-- 3. IT VISIT (2 IMAGES REQUESTED) -->
+        <div class="experience-card" style="border-top: 8px solid #a855f7;">
+            <div class="card-header">
+                <div>
+                    <h3><i class="fa-solid fa-building-circle-arrow-right"></i> Corporate IT Visits</h3>
+                    <p>Bridging classroom coding with enterprise reality. Regular field dispatches to leading software development houses, cloud data centers, and IT infrastructure hubs give scholars direct exposure to live agile production floors.</p>
+                </div>
+                <span class="img-tag"><i class="fa-solid fa-camera"></i> 2 Image Bay</span>
+            </div>
+
+            <div class="grid-split-2">
+                <div class="img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80');">
+                    <div class="img-label">Corporate Headquarters & Software Park Dispatch</div>
+                </div>
+                <div class="img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80');">
+                    <div class="img-label">Live Production Floor & Server Architecture Briefing</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. EDUCATIONAL TOUR (2 IMAGES REQUESTED) -->
+        <div class="experience-card" style="border-top: 8px solid #c084fc;">
+            <div class="card-header">
+                <div>
+                    <h3><i class="fa-solid fa-bus"></i> Educational Tours</h3>
+                    <p>Expanding geographic and intellectual horizons. Multi-day outstation educational expeditions combine intensive technological workshops at national tech institutions with lifelong peer bonding experiences.</p>
+                </div>
+                <span class="img-tag"><i class="fa-solid fa-camera"></i> 2 Image Bay</span>
+            </div>
+
+            <div class="grid-split-2">
+                <div class="img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=80');">
+                    <div class="img-label">Outstation Campus Expedition & Tech Symposium</div>
+                </div>
+                <div class="img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1539635278303-d4002c07eae3?auto=format&fit=crop&w=800&q=80');">
+                    <div class="img-label">Scholar Community Exploration & Cultural Learning</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. CULTURAL FEST (4 IMAGES REQUESTED - EDITORIAL MOSAIC) -->
+        <div class="experience-card" style="border-top: 8px solid #d8b4fe;">
+            <div class="card-header">
+                <div>
+                    <h3><i class="fa-solid fa-masks-theater"></i> Cultural Fests</h3>
+                    <p>The vibrant heartbeat of college life. From immersive creative competitions like <em>Musical Canvas</em> to high-energy stage performances, cultural celebrations unleash student imagination across music, theatre, and visual arts.</p>
+                </div>
+                <span class="img-tag"><i class="fa-solid fa-camera"></i> 4 Image Bay</span>
+            </div>
+
+            <div class="grid-mosaic-4">
+                <div class="img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=600&q=80'); height:220px;">
+                    <div class="img-label">Stage Performance Showdown</div>
+                </div>
+                <div class="img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1460723237483-7a6dc9d0b212?auto=format&fit=crop&w=600&q=80'); height:220px;">
+                    <div class="img-label">Creative Canvas & Art Exhibitions</div>
+                </div>
+                <div class="img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=600&q=80'); height:220px;">
+                    <div class="img-label">Campus Crowd Energy</div>
+                </div>
+                <div class="img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=600&q=80'); height:220px;">
+                    <div class="img-label">Award & Felicitation Ceremony</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 6. BIGGEST EVENT (3 IMAGES REQUESTED - FLAGSHIP BENTO) -->
+        <div class="experience-card" style="border-top: 8px solid #6b21a8; background: linear-gradient(180deg, #ffffff 0%, #faf5ff 100%);">
+            <div class="card-header">
+                <div>
+                    <h3><i class="fa-solid fa-trophy"></i> Our Flagship Events</h3>
+                    <p>Where the entire campus unites. Our mega-events bring thousands together for legendary grand fests—featuring massive culinary Food Fests, entrepreneurial barter showdowns, and inter-college championship cups.</p>
+                </div>
+                <span class="img-tag" style="background:#f3e8ff; border-color:#d8b4fe;"><i class="fa-solid fa-camera"></i> Flagship 3 Bay</span>
+            </div>
+
+            <div class="grid-flagship-3">
+                <!-- Main Featured Left Image -->
+                <div class="img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=1000&q=80'); min-height: 440px;">
+                    <div class="img-label" style="font-size:1rem; padding: 2rem 1.5rem;">The Mega Campus Fest Main Stage Spectacle</div>
+                </div>
+                
+                <!-- Two Stacked Right Images -->
+                <div class="flagship-stacked">
+                    <div class="img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=600&q=80'); min-height: 205px;">
+                        <div class="img-label">Culinary Food Fest & Student Stalls</div>
+                    </div>
+                    <div class="img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=600&q=80'); min-height: 205px;">
+                        <div class="img-label">Inter-College Competitions & Barter Showdowns</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CLOSING BANNER -->
+        <div class="beyond-closing">
+            <h2>LIVE • LEAD • INSPIRE</h2>
+            <p>Your three years at Gosrani College are the canvas. Paint a masterpiece that echoes long after graduation.</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Smt. C.Z.M. Gosrani BCA College Freshers Orientation Day | Beyond the Campus Portfolio</p>
+        <p style="margin-top:0.4rem; font-size:0.8rem;">Designed & Developed by <strong>Dhruvrajsinh Padhiyar</strong></p>
+    </footer>
+
+</body>
+</html>

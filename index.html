@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freshers Orientation Day Portal - Smt. C.Z.M. Gosrani BCA College</title>
+    
+    <!-- Ultra-Clean Editorial Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --navy-command: #0a2540;
+            --blue-nep: #0056b3;
+            --orange-addon: #ff6b00;
+            --purple-beyond: #7e22ce;
+            
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --bg-base: #ffffff;
+            --border-subtle: rgba(226, 232, 240, 0.8);
+            
+            /* ₹100,000 SaaS Elevation Shadows */
+            --shadow-header: 0 4px 20px -2px rgba(10, 37, 64, 0.05);
+            --shadow-card: 0 10px 25px -3px rgba(10, 37, 64, 0.08), 0 4px 6px -2px rgba(10, 37, 64, 0.04);
+            --shadow-hover-blue: 0 25px 35px -5px rgba(0, 86, 179, 0.22), 0 10px 10px -5px rgba(0, 86, 179, 0.1);
+            --shadow-hover-orange: 0 25px 35px -5px rgba(255, 107, 0, 0.22), 0 10px 10px -5px rgba(255, 107, 0, 0.1);
+            --shadow-hover-purple: 0 25px 35px -5px rgba(126, 34, 206, 0.22), 0 10px 10px -5px rgba(126, 34, 206, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-base);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+            
+            /* BRO: PURE CSS ELECTRIC ORANGE DOTTED CANVAS BACKGROUND */
+            background-image: radial-gradient(rgba(255, 107, 0, 0.35) 1.5px, transparent 1.5px);
+            background-size: 28px 28px;
+            background-position: 0 0;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Lexend', sans-serif;
+            color: var(--navy-command);
+        }
+
+        /* --- THE GRAND COMMANDING SPLIT-HEADER --- */
+        .grand-header {
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 4px solid var(--navy-command);
+            padding: 1.8rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: var(--shadow-header);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-logo-slot {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 2px dashed #94a3b8;
+            background: #f8fafc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 0.68rem;
+            font-weight: 700;
+            color: #64748b;
+            padding: 6px;
+            flex-shrink: 0;
+            transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        .header-logo-slot:hover {
+            border-color: var(--orange-addon);
+            background: #fff0e6;
+            transform: scale(1.06);
+            color: var(--orange-addon);
+        }
+
+        .header-center {
+            text-align: center;
+            flex: 1;
+            padding: 0 2rem;
+        }
+
+        .header-center .trust-eyebrow {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--orange-addon);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 0.4rem;
+        }
+
+        .header-center h1 {
+            font-size: 2.2rem;
+            font-weight: 900;
+            letter-spacing: -0.5px;
+            line-height: 1.1;
+        }
+
+        .header-center .accreditation-sub {
+            font-size: 1rem;
+            color: var(--text-muted);
+            font-weight: 600;
+            margin-top: 0.4rem;
+            display: inline-block;
+            background: #fcf3e7;
+            padding: 0.2rem 1rem;
+            border-radius: 50px;
+        }
+
+        /* --- HERO PRESENTATION HOOK --- */
+        .portal-hero {
+            text-align: center;
+            max-width: 950px;
+            margin: 4.5rem auto 3.5rem auto;
+            padding: 0 5%;
+        }
+
+        .event-badge {
+            background: #1e293b;
+            color: #ffffff;
+            font-family: 'Lexend', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 700;
+            padding: 0.6rem 1.8rem;
+            border-radius: 50px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+        }
+
+        .event-badge i { color: var(--orange-addon); }
+
+        .portal-hero h2 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            letter-spacing: -1.5px;
+            line-height: 1.15;
+            margin-bottom: 1.2rem;
+        }
+
+        .portal-hero p {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            font-weight: 400;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* --- THE TRI-PILLAR SAAS GALLERY --- */
+        .saas-gallery {
+            max-width: 1400px;
+            margin: 0 auto 6rem auto;
+            padding: 0 4%;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2.5rem;
+            align-items: stretch;
+        }
+
+        .gallery-card {
+            background: #ffffff;
+            border: 1px solid var(--border-subtle);
+            border-radius: 28px;
+            box-shadow: var(--shadow-card);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: all 0.45s cubic-bezier(0.165, 0.84, 0.44, 1);
+            position: relative;
+            overflow: hidden;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .gallery-card:hover {
+            transform: translateY(-14px);
+            border-color: transparent;
+        }
+
+        /* TOP VISUAL SHOWCASE WINDOWS */
+        .card-preview-window {
+            height: 220px;
+            width: 100%;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .window-nep { background-image: url('./nep.png'); }
+        .window-addon { background-image: url('./ui.avif'); }
+        .window-beyond { background-image: url('./campus.png'); }
+
+        .preview-overlay {
+            position: absolute;
+            top: 1rem; left: 1rem;
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        /* Theme Color Wiring & Hover Effects */
+        .card-nep .preview-overlay { background: rgba(0, 86, 179, 0.9); color: white; }
+        .card-nep:hover { box-shadow: var(--shadow-hover-blue); }
+        .card-nep:hover .card-footer-link { background: var(--blue-nep); color: white; }
+
+        .card-addon .preview-overlay { background: rgba(255, 107, 0, 0.9); color: white; }
+        .card-addon:hover { box-shadow: var(--shadow-hover-orange); }
+        .card-addon:hover .card-footer-link { background: var(--orange-addon); color: white; }
+
+        .card-beyond .preview-overlay { background: rgba(126, 34, 206, 0.9); color: white; }
+        .card-beyond:hover { box-shadow: var(--shadow-hover-purple); }
+        .card-beyond:hover .card-footer-link { background: var(--purple-beyond); color: white; }
+
+        .card-body {
+            padding: 2.5rem 2.2rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .gallery-card h3 {
+            font-size: 1.85rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        .gallery-card p {
+            color: var(--text-muted);
+            font-size: 0.98rem;
+            margin-bottom: 2rem;
+            flex: 1;
+        }
+
+        /* Dynamic Topic Pills */
+        .pill-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: auto;
+        }
+
+        .topic-pill {
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.3rem 0.8rem;
+            border-radius: 6px;
+        }
+
+        .pill-blue { background: #e6f0fa; color: var(--blue-nep); }
+        .pill-orange { background: #fff0e6; color: var(--orange-addon); }
+        .pill-purple { background: #f3e8ff; color: var(--purple-beyond); }
+
+        /* Bottom Action Footer */
+        .card-footer-link {
+            padding: 1.5rem 2.2rem;
+            background: #f8fafc;
+            border-top: 1px solid #f1f5f9;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-family: 'Lexend', sans-serif;
+            font-weight: 700;
+            font-size: 1.05rem;
+            transition: all 0.35s ease;
+        }
+
+        .link-nep { color: var(--blue-nep); }
+        .link-addon { color: var(--orange-addon); }
+        .link-beyond { color: var(--purple-beyond); }
+
+        .gallery-card:hover .card-footer-link i {
+            transform: translateX(8px);
+            transition: transform 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: #FEF3E2;
+            border-top: 2px solid #FF6A1C;
+            padding: 2.5rem 5%;
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        footer strong { color: var(--navy-command); font-weight: 700; }
+
+        @media screen and (max-width: 1024px) {
+            .saas-gallery { grid-template-columns: 1fr; max-width: 650px; }
+            .grand-header { flex-direction: column; gap: 1.5rem; }
+            .header-center h1 { font-size: 1.7rem; }
+            .portal-hero h2 { font-size: 2.6rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- COMMANDING GRAND SPLIT-HEADER -->
+    <header class="grand-header">
+        <!-- FAR LEFT: 90px Trust Logo Anchor -->
+        <img class="header-logo-slot" src="./oet logo.png" alt="logo-1"></img>
+
+        <!-- CENTER: Massive Institution Announcement -->
+        <div class="header-center">
+            <span class="trust-eyebrow">Oshwal Education Trust Managed</span>
+            <h1>SMT. C.Z.M. GOSRANI B.C.A. COLLEGE</h1>
+            <div class="accreditation-sub"><i class="fa-solid fa-award"></i> BCA & M.Sc. (IT & CA) • UGC Validated Hub</div>
+        </div>
+
+        <!-- FAR RIGHT: 90px College Logo Anchor -->
+        <img class="header-logo-slot" src="./czmg-logo.png" alt="logo-2" ></img>
+    </header>
+
+    <!-- NARRATIVE HOOK -->
+    <section class="portal-hero">
+        <div class="event-badge">
+            <i class="fa-solid fa-bolt"></i> Freshers Orientation Day
+        </div>
+        <h2>The BCA Scholar's Ecosystem</h2>
+        <p>Welcome to our interactive digital exhibition. Select an architectural pillar below to explore statutory degree progression, industry-aligned tech stacks, and campus culture.</p>
+    </section>
+
+    <!-- THE TRI-PILLAR SAAS GALLERY -->
+    <main class="saas-gallery">
+
+        <!-- SECTION 1: NEP 2020 (ACTIVE • ROYAL BLUE) -->
+        <a href="./NEP.html" class="gallery-card card-nep">
+            <div class="card-preview-window window-nep">
+                <div class="preview-overlay"><i class="fa-solid fa-circle-check"></i> Active Portal</div>
+            </div>
+            
+            <div class="card-body">
+                <h3 style="color: var(--blue-nep);">National Education Policy 2020</h3>
+                <p>Navigate India's modernized modular degree framework. Explore multiple entry and exit pathways, statutory credit counts from Certificate to Research (40 to 176 Credits), and the Academic Bank of Credits (ABC).</p>
+                
+                <div class="pill-grid">
+                    <span class="topic-pill pill-blue">Modular Exits</span>
+                    <span class="topic-pill pill-blue">ABC Wallet</span>
+                    <span class="topic-pill pill-blue">UGC Backed</span>
+                </div>
+            </div>
+
+            <div class="card-footer-link link-nep">
+                <span>Enter Presentation Hub</span>
+                <i class="fa-solid fa-arrow-right-long"></i>
+            </div>
+        </a>
+
+        <!-- SECTION 2: ADD-ON COURSES (ACTIVE • ELECTRIC ORANGE) -->
+        <a href="./addon.html" class="gallery-card card-addon">
+            <div class="card-preview-window window-addon">
+                <div class="preview-overlay"><i class="fa-solid fa-fire"></i> Active Portal</div>
+            </div>
+            
+            <div class="card-body">
+                <h3 style="color: var(--orange-addon);">Next-Gen Add-on Tech Stack</h3>
+                <p>Bridging foundational computer science theory with high-paying modern industry specializations. Explore curriculum add-ons engineered to build production-ready developer portfolios.</p>
+                
+                <div class="pill-grid">
+                    <span class="topic-pill pill-orange">UI/UX Design</span>
+                    <span class="topic-pill pill-orange">Graphic Designing</span>
+                    <span class="topic-pill pill-orange">AI-Native Dev</span>
+                    <span class="topic-pill pill-orange">Data Analytics</span>
+                </div>
+            </div>
+
+            <div class="card-footer-link link-addon">
+                <span>Explore Technical Add-ons</span>
+                <i class="fa-solid fa-arrow-right-long"></i>
+            </div>
+        </a>
+
+        <!-- SECTION 3: BEYOND THE CAMPUS (ACTIVE • AMETHYST PURPLE) -->
+        <a href="./campus.html" class="gallery-card card-beyond">
+            <div class="card-preview-window window-beyond">
+                <div class="preview-overlay"><i class="fa-solid fa-compass"></i> Active Portal</div>
+            </div>
+            
+            <div class="card-body">
+                <h3 style="color: var(--purple-beyond);">Beyond the Campus</h3>
+                <p>Discover the collaborative community footprint defining student life at Gosrani College. Explore student organizational leadership, Social Service Clubs, tech fests, and hackathon culture.</p>
+                
+                <div class="pill-grid">
+                    <span class="topic-pill pill-purple">Campus Leadership</span>
+                    <span class="topic-pill pill-purple">Clubs</span>
+                    <span class="topic-pill pill-purple">Educatinal Tours</span>
+                    <span class="topic-pill pill-purple">IT Visit</span>
+                    <span class="topic-pill pill-purple">NCC</span>
+                    <span class="topic-pill pill-purple">Cultural Fests</span>
+                </div>
+            </div>
+
+            <div class="card-footer-link link-beyond">
+                <span>Discover Campus Culture</span>
+                <i class="fa-solid fa-arrow-right-long"></i>
+            </div>
+        </a>
+
+    </main>
+
+    <footer>
+        <p>Engineered for Freshers Orientation Day • Smt. C.Z.M. Gosrani BCA College | Designed & Developed by <strong>Dhruvrajsinh Padhiyar</strong></p>
+    </footer>
+
+</body>
+</html>
